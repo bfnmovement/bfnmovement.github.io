@@ -34,7 +34,7 @@ BFN is responsible for your personal information in the app. In data protection 
 |---|---|---|
 | **Your account:** your email address, your password (stored scrambled, so nobody can read it, not even us), a member number the app creates for you, and when you confirmed you're 18 or over | To create your account, let you sign in and send you account emails, such as confirming your email address or resetting your password. We keep when you confirmed your age as a record that we checked | **Contract:** we need it to provide the app you signed up for. **Legitimate interests** for the record of your age confirmation: showing that our members are adults |
 | **Your profile:** your name, your username (your unique @name), your profile photo, your bio and your privacy settings | To show your profile to other members, and next to what you share, in the way your privacy settings allow. Only people signed in to BFN can see profiles and profile photos | **Contract** |
-| **What you share:** your posts, photos, videos and comments | To show them to the people you choose | **Contract** |
+| **What you share:** your posts (the words, and any photo with them), videos and comments, and when you shared them | To show them to the people you choose. For now that's everyone signed in to BFN; people who aren't signed in can't see them | **Contract** |
 | **Your connections:** who you follow, your reactions to posts and who you've blocked | To build your feed, show your reactions, and keep members you've blocked away from you | **Contract** |
 | **Reports:** what you report and why, reports other members make about your content, and what we did about them | To keep the community safe and act on harmful content | **Legitimate interests:** keeping members safe. Sometimes the law also requires us to act |
 | **Security records:** your IP address (the internet address your phone uses), your type of phone and when you signed in | To keep accounts secure, spot misuse and fix problems | **Legitimate interests:** keeping the app and your account secure |
@@ -46,7 +46,7 @@ BFN is responsible for your personal information in the app. In data protection 
 
 **Information from other members:** most of what we hold comes from you. Some comes from other members, for example when they react to or comment on your posts, or report something you've shared.
 
-**What we don't collect:** your location, your phone's contacts, health data from your phone or watch, or advertising identifiers. The app doesn't use advertising or analytics tools. If that ever changes, we'll update this policy first. When you add a profile photo, the app saves a smaller copy before uploading it, which leaves out hidden details stored in the photo, such as where it was taken.
+**What we don't collect:** your location, your phone's contacts, health data from your phone or watch, or advertising identifiers. The app doesn't use advertising or analytics tools. If that ever changes, we'll update this policy first. When you add a photo to your profile or a post, the app saves a smaller copy before uploading it, which leaves out hidden details stored in the photo, such as where it was taken. The app only uses your camera when you tap **Take photo**, and only keeps a photo you choose to share.
 
 ### Sensitive things you choose to share
 
@@ -71,14 +71,14 @@ Your information is stored in **London, UK**. It's encrypted while it travels be
 
 Encryption protects your information from outsiders. It doesn't hide it from BFN. We can see what's stored when we need to, for example to look into a report.
 
-Inside the app, rules in the database decide what each member can see and change. For example, only you can change your profile or edit your own posts, people who aren't signed in can't see profiles, and members you've blocked can't see you.
+Inside the app, rules in the database decide what each member can see and change. For example, only you can change your profile or delete your own posts, people who aren't signed in can't see profiles, and members you've blocked can't see you.
 
 ## How long we keep it
 
 | What | How long |
 |---|---|
 | Your account and profile | Until you delete your account. If you change or remove your profile photo, the old one is deleted straight away |
-| Your posts, photos, videos, comments and reactions | Until you delete them, or delete your account |
+| Your posts, photos, videos, comments and reactions | Until you delete them, or delete your account. Deleting a post deletes its photo too |
 | Blocks | Until you unblock the member, or either of you deletes your account |
 | Reports | Up to 1 year after we close the report, so we can deal with repeated abuse. Longer only if we need them for a legal claim or to protect someone's safety |
 | Security records | Up to 90 days |
